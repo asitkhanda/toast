@@ -1,8 +1,8 @@
 cask "toast-app" do
   # Reference copy only. The canonical cask is maintained in the external
   # asitkhanda/homebrew-toast-tap repository.
-  version "0.5.0"
-  sha256 "b96d70ecd2d2171bc3d6af9765d69a63ced27e6dde3a6cea1da01ea565bab95f"
+  version "0.5.1"
+  sha256 "01391736d9c06086df9a00830e1c18fad61743709453bfffb3b52492d0b8f75a"
 
   url "https://github.com/asitkhanda/toast/releases/download/v#{version}/Toast-#{version}.dmg"
   name "Toast"

@@ -87,5 +87,20 @@
         type="application/octet-stream"
         sparkle:edSignature="otWHrinTTt8pkMIO92Jv9kc7O+v5iYP9pFuC3GW8ZsuOyGAsI1vk4D8wEuVyY2Yi76zpX2Y1urjDf4UC0wdSCA=="/>
     </item>
+    <item>
+      <title>Version 0.5.1</title>
+      <description><![CDATA[
+<h2>What's New in Toast 0.5.1</h2>
+<p>Toast's website is now <a href="https://toast.refrakted.com">toast.refrakted.com</a>. The app's update feed, website, privacy policy and terms links point there.</p>
+      ]]></description>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <pubDate>Fri, 25 Dec 2026 21:03:56 +0000</pubDate>
+      <enclosure
+        url="https://github.com/asitkhanda/toast/releases/download/v0.5.1/Toast-0.5.1.zip"
+        length="5514608"
+        type="application/octet-stream"
+        sparkle:edSignature="C/ZJyFboS78xCYnCQv9CeZ36XpJ1TmM3KLHxiWzTsgL00jlq6AF60Fzu/qLm5CPHAUsWQVyPI43SDEhz3mAHDQ=="/>
+    </item>
 </channel>
 </rss>
