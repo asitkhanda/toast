@@ -62,8 +62,8 @@ Use **G2 Sub-CA (Xcode 11.4.1 or later)** when asked.
 
 | Field | Value |
 |---|---|
-| Privacy Policy URL | `https://toast.asit.space/privacy` |
-| Support URL | `https://toast.asit.space` |
+| Privacy Policy URL | `https://toast.refrakted.com/privacy` |
+| Support URL | `https://toast.refrakted.com` |
 | Category | Developer Tools or Utilities |
 | Price | Free |
 

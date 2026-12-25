@@ -4,18 +4,18 @@ A lightweight **menu bar (macOS)** and **system tray (Windows)** app for live Ve
 
 | Platform | Install | Auto-update |
 |----------|---------|-------------|
-| **macOS** | [DMG](https://toast.asit.space/download?platform=mac) or Homebrew | Sparkle |
-| **Windows** | [Setup.exe](https://toast.asit.space/download?platform=windows) | Velopack |
+| **macOS** | [DMG](https://toast.refrakted.com/download?platform=mac) or Homebrew | Sparkle |
+| **Windows** | [Setup.exe](https://toast.refrakted.com/download?platform=windows) | Velopack |
 
-- **Landing page:** [toast.asit.space](https://toast.asit.space)
-- **macOS update feed:** [toast.asit.space/appcast.xml](https://toast.asit.space/appcast.xml)
+- **Landing page:** [toast.refrakted.com](https://toast.refrakted.com)
+- **macOS update feed:** [toast.refrakted.com/appcast.xml](https://toast.refrakted.com/appcast.xml)
 - **Source:** macOS in [`Toast/`](Toast/), Windows in [`toast-win/`](toast-win/) (same product version)
 
 ## Install
 
 ### macOS
 
-1. Download from [toast.asit.space/download?platform=mac](https://toast.asit.space/download?platform=mac) (latest `.dmg`).
+1. Download from [toast.refrakted.com/download?platform=mac](https://toast.refrakted.com/download?platform=mac) (latest `.dmg`).
 2. Open the DMG and drag **Toast** into **Applications**.
 3. Double-click **Toast** in Applications and complete onboarding with a **read-only, team-scoped** [Vercel personal access token](https://vercel.com/account/tokens), then pick projects to watch.
 
@@ -23,7 +23,7 @@ The DMG includes a **How to Open Toast.txt** guide with the same steps. Automati
 
 ### Windows
 
-1. Download from [toast.asit.space/download?platform=windows](https://toast.asit.space/download?platform=windows) (`Toast-{version}-win-x64-Setup.exe` on the GitHub Release).
+1. Download from [toast.refrakted.com/download?platform=windows](https://toast.refrakted.com/download?platform=windows) (`Toast-{version}-win-x64-Setup.exe` on the GitHub Release).
 2. Run the installer and launch **Toast** from the Start menu (lives in the system tray).
 3. Complete the same onboarding with a read-only Vercel token.
 
@@ -133,9 +133,9 @@ Never commit the private key. The file is listed in `.gitignore`.
 2. Set **Root Directory** to `web`.
 3. Set **Output Directory** to `public` (Build Command can stay empty).
 4. Deploy (static site plus one Edge Function — no build command required).
-5. Add custom domain **`toast.asit.space`** in Vercel → Domains.
-6. In your DNS provider for `asit.space`, add the CNAME record Vercel shows (typically `toast` → `cname.vercel-dns.com`).
-7. Verify [https://toast.asit.space/](https://toast.asit.space/) shows the landing page, [https://toast.asit.space/download?platform=mac](https://toast.asit.space/download?platform=mac) redirects to the latest DMG, [https://toast.asit.space/download?platform=windows](https://toast.asit.space/download?platform=windows) resolves to the Windows Setup.exe when published, and [https://toast.asit.space/appcast.xml](https://toast.asit.space/appcast.xml) returns XML over HTTPS.
+5. Add custom domain **`toast.refrakted.com`** in Vercel → Domains.
+6. In your DNS provider for `refrakted.com`, add the CNAME record Vercel shows (typically `toast` → `cname.vercel-dns.com`).
+7. Verify [https://toast.refrakted.com/](https://toast.refrakted.com/) shows the landing page, [https://toast.refrakted.com/download?platform=mac](https://toast.refrakted.com/download?platform=mac) redirects to the latest DMG, [https://toast.refrakted.com/download?platform=windows](https://toast.refrakted.com/download?platform=windows) resolves to the Windows Setup.exe when published, and [https://toast.refrakted.com/appcast.xml](https://toast.refrakted.com/appcast.xml) returns XML over HTTPS.
 
 Optional: set **`GITHUB_REPO`** (e.g. `owner/repo`) if the repo slug differs from `asitkhanda/toast`.
 
@@ -166,7 +166,7 @@ The [Release workflow](.github/workflows/release.yml) will:
 - **Windows:** Build WinUI app + Velopack `Toast-{version}-win-x64-Setup.exe` (optional Authenticode if secrets are set). Windows failures do **not** block the Mac release.
 - **Publish:** Create a GitHub Release with Mac assets always, Windows Setup.exe when present, and a combined `SHA256SUMS.txt`
 
-Installed macOS apps check `https://toast.asit.space/appcast.xml` automatically and via **Check for Updates…** in Settings. Windows apps update via Velopack from GitHub Releases.
+Installed macOS apps check `https://toast.refrakted.com/appcast.xml` automatically and via **Check for Updates…** in Settings. Windows apps update via Velopack from GitHub Releases.
 
 ### Homebrew tap setup (one-time)
 
@@ -198,7 +198,7 @@ Toast includes optional anonymous product analytics (“Help improve Toast” in
 
 **What is not collected:** your Vercel token, team IDs, project names, deployment URLs, or personal identifiers.
 
-You can disable analytics at any time in **Settings → Privacy → Help improve Toast**. See the [privacy policy](https://toast.asit.space/privacy) for details.
+You can disable analytics at any time in **Settings → Privacy → Help improve Toast**. See the [privacy policy](https://toast.refrakted.com/privacy) for details.
 
 ## Security
 

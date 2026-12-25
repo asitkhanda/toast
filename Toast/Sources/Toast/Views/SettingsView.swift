@@ -507,7 +507,7 @@ private struct PrivacyTab: View {
                     }
                 Text("Sends anonymous usage data and crash reports to help fix bugs. It never includes your tokens, project names, account names or personal information.")
                     .settingsHelp()
-                Link("Read the privacy policy", destination: URL(string: "https://toast.asit.space/privacy")!)
+                Link("Read the privacy policy", destination: URL(string: "https://toast.refrakted.com/privacy")!)
             } header: {
                 Text("Analytics")
             }
@@ -545,9 +545,9 @@ private struct AboutTab: View {
             }
 
             Section {
-                Link("Website", destination: URL(string: "https://toast.asit.space")!)
-                Link("Privacy policy", destination: URL(string: "https://toast.asit.space/privacy")!)
-                Link("Terms", destination: URL(string: "https://toast.asit.space/terms")!)
+                Link("Website", destination: URL(string: "https://toast.refrakted.com")!)
+                Link("Privacy policy", destination: URL(string: "https://toast.refrakted.com/privacy")!)
+                Link("Terms", destination: URL(string: "https://toast.refrakted.com/terms")!)
             } header: {
                 Text("Links")
             }

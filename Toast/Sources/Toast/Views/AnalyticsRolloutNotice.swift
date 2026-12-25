@@ -26,7 +26,7 @@ struct AnalyticsRolloutNotice: View {
             .font(.callout)
             .foregroundStyle(.secondary)
 
-            Link("Read the privacy policy", destination: URL(string: "https://toast.asit.space/privacy")!)
+            Link("Read the privacy policy", destination: URL(string: "https://toast.refrakted.com/privacy")!)
 
             HStack {
                 Button("Review in Settings") {

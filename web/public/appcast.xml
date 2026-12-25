@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Toast Updates</title>
-    <link>https://toast.asit.space</link>
+    <link>https://toast.refrakted.com</link>
     <description>Updates for Toast</description>
     <language>en</language>
     <item>
@@ -76,7 +76,7 @@
   <li>Cloudflare support is on macOS for now. The Windows app is unchanged and still supports Vercel.</li>
   <li>The website has also been redesigned, with dark mode and clearer install steps.</li>
 </ul>
-<p><a href="https://toast.asit.space">toast.asit.space</a></p>
+<p><a href="https://toast.refrakted.com">toast.refrakted.com</a></p>
       ]]></description>
       <sparkle:version>14</sparkle:version>
       <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>

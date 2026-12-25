@@ -20,8 +20,8 @@ open it normally after you copy it to Applications.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Download & updates: https://toast.asit.space
-More help:         https://toast.asit.space/#install
+Download & updates: https://toast.refrakted.com
+More help:         https://toast.refrakted.com/#install
 
 Verify release checksums (optional):
   shasum -a 256 Toast-*.dmg

@@ -7,7 +7,7 @@ cask "toast-app" do
   url "https://github.com/asitkhanda/toast/releases/download/v#{version}/Toast-#{version}.dmg"
   name "Toast"
   desc "Toast is a menu bar app (no Dock icon) to check your Vercel deployments live. A read-only Vercel personal access token is required to use it."
-  homepage "https://toast.asit.space/"
+  homepage "https://toast.refrakted.com/"
 
   depends_on macos: :sonoma
   depends_on arch: :arm64

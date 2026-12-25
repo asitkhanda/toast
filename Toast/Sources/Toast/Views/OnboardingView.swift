@@ -469,7 +469,7 @@ struct OnboardingView: View {
                     .font(.callout)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
-                Link("Read the privacy policy", destination: URL(string: "https://toast.asit.space/privacy")!)
+                Link("Read the privacy policy", destination: URL(string: "https://toast.refrakted.com/privacy")!)
                     .font(.callout)
             }
             .padding(12)

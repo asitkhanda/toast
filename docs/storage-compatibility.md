@@ -12,7 +12,7 @@ migration and rollback plan.
 - Cloudflare Keychain account: `cloudflare-api-token`
 - Saved `watchedProjects` entries without a `provider` field decode as Vercel
 - Application Support directory: `com.toast.app`
-- Sparkle feed: `https://toast.asit.space/appcast.xml`
+- Sparkle feed: `https://toast.refrakted.com/appcast.xml`
 - Sparkle public key: `SUPublicEDKey` in `Toast/Resources/Info.plist`
 
 The token remains protected by `kSecAttrAccessibleWhenUnlockedThisDeviceOnly`
